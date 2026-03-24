@@ -35,10 +35,10 @@ export default function LandingPage() {
         <NavbarStyleCentered
           brandName="PEKÁREŇ ORION BALKÁN"
           navItems={[
-            { name: "Ponuka", id: "products", href: "#products" },
-            { name: "Recenzie", id: "testimonials", href: "#testimonials" },
-            { name: "Prečo my", id: "why-us", href: "#why-us" },
-            { name: "Kontakt", id: "contact", href: "#contact" }
+            { name: "Ponuka", id: "products" },
+            { name: "Recenzie", id: "testimonials" },
+            { name: "Prečo my", id: "why-us" },
+            { name: "Kontakt", id: "contact" }
           ]}
           button={{ text: "Navštíviť nás dnes", href: "#contact" }}
         />
@@ -74,6 +74,7 @@ export default function LandingPage() {
           ]}
           buttons={[{ text: "Príď ochutnať rozdiel", href: "#contact" }]} 
           textboxLayout="default"
+          useInvertedBackground={false}
           ariaLabel="Customer testimonials section"
         />
       </div>
@@ -92,6 +93,7 @@ export default function LandingPage() {
           gridVariant="bento-grid"
           animationType="slide-up"
           textboxLayout="default"
+          useInvertedBackground={false}
           ariaLabel="Product offerings section"
         />
       </div>
@@ -99,7 +101,6 @@ export default function LandingPage() {
       <div id="why-us" data-section="why-us">
         <TextAbout
           title="Prečo si zákazníci vyberajú práve nás?"
-          description="V Pekárni Orion Balkán dbáme na čerstvosť, ktorá vydrží aj na druhý deň, a ponúkame veľký výber produktov počas celého dňa. Garantujeme rýchle vybavenie bez čakania, príjemnú atmosféru na posedenie pri výbornej káve a kvalitu, ktorá prekonáva akúkoľvek konkurenciu. Nie je to len pečivo, je to zážitok, ktorý vás prinúti vracať sa každý deň."
           useInvertedBackground={false}
           ariaLabel="Why choose us section"
         />
